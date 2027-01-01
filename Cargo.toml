@@ -15,5 +15,5 @@ zip = "9.0.5"
 rusqlite = { version = "0.43.0", features = ["bundled-sqlcipher-vendored-openssl"] }
 tempfile = "3.27.0"
 clap = { version = "4.6.1", features = ["derive"] }
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 jaded = { version = "0.5.0", features = ["derive"] }
